@@ -1,0 +1,36 @@
+# Exact versions for a Linux server (uv pip sync requirements-lock.txt). Regenerate after editing requirements.txt:
+#   uv pip compile requirements.txt --python-version 3.11 --exclude-newer "7 days" --no-annotate --no-header -o requirements-lock.txt
+# Mac-only tools (iCloud sync, 3D case) are in requirements-mac.txt.
+bitstring==5.0.0
+certifi==2026.10.23
+cffi==2.1.1
+charset-normalizer==3.5.2
+click==8.5.1
+cryptography==50.0.2
+epaper-dithering==6.1.1
+esp-pylib==1.2.1
+esptool==5.5.0
+google-auth==2.61.0
+google-auth-oauthlib==1.5.0
+idna==3.20
+intelhex==2.3.0
+markdown-it-py==4.2.0
+mdurl==0.1.2
+numpy==2.4.6
+oauthlib==4.0.1
+pillow==13.0.0
+pillow-heif==1.8.0
+pyasn1==0.6.5
+pyasn1-modules==0.4.2
+pycparser==3.12
+pygments==2.21.0
+pyserial==3.5
+pyyaml==6.0.3
+reedsolo==1.7.0
+requests==2.34.2
+requests-oauthlib==2.0.0
+rich==15.0.0
+rich-click==1.9.9
+tibs==2.0.2
+urllib3==2.8.0
+websockets==17.4

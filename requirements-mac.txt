@@ -1,0 +1,7 @@
+# Mac-only extras on top of requirements.txt: the iCloud Photos sync (scripts/sync_icloud.sh) and the 3D case
+# (case/ee02_case.py). Not needed on the server. uv pip install -p .venv -r requirements-mac.txt
+-r requirements.txt
+osxphotos==0.77.2
+trimesh==5.1.1
+manifold3d==3.5.4
+matplotlib==3.11.2

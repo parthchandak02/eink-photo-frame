@@ -1,0 +1,18 @@
+#pragma once
+// Copy to config.h (gitignored) and fill in. Never commit config.h: it holds the Wi-Fi password
+// and the frame key.
+
+#define WIFI_SSID     "your-2.4GHz-ssid"
+#define WIFI_PASSWORD "your-password"
+
+// The frame server, reached over HTTPS (for example through a Cloudflare tunnel). No trailing slash.
+#define SERVER_URL    "https://frame.example.com"
+// Must equal FRAME_KEY in the project's .env on the server (the server answers 401 without it).
+#define FRAME_KEY     "paste-FRAME_KEY-from-.env"
+
+// Optional: a static IP skips DHCP and saves about a second of radio time per wake.
+// STATIC_DNS must resolve public names now that the server is on the internet.
+// #define STATIC_IP      192, 168, 4, 60
+// #define STATIC_GATEWAY 192, 168, 4, 1
+// #define STATIC_SUBNET  255, 255, 255, 0
+// #define STATIC_DNS     192, 168, 4, 1

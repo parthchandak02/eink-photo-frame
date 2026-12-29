@@ -1,0 +1,13 @@
+# systemd user unit. Copy to ~/.config/systemd/user/, set the path below, then:
+#   systemctl --user daemon-reload && systemctl --user enable --now eink-frame
+#   loginctl enable-linger "$USER"   # keep it running after you log out
+[Unit]
+Description=E-ink photo frame server
+
+[Service]
+WorkingDirectory=%h/eink-display
+ExecStart=%h/eink-display/.venv/bin/python server/frame_server.py
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

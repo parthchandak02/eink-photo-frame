@@ -1,0 +1,12 @@
+{
+  "title": "Photo frame",
+  "interval_minutes": 60,
+  "poll_minutes": 30,
+  "quiet_start": "23:00",
+  "quiet_end": "07:00",
+  "render": {
+    "orientation": "portrait",
+    "fit": "cover"
+  },
+  "battery_badge": "low"
+}

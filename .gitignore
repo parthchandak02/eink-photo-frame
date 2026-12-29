@@ -1,0 +1,15 @@
+.venv/
+cache/
+backups/
+.secrets/
+photos/
+firmware/photo_frame/config.h
+firmware/photo_frame/build/
+vendor/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+old/
+.env
+config.json

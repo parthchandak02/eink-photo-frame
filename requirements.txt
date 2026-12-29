@@ -1,0 +1,7 @@
+epaper-dithering==6.1.1
+esptool==5.5.0
+numpy==2.4.6
+pillow==13.0.0
+pillow_heif==1.8.0
+requests==2.34.2
+google-auth-oauthlib==1.5.0
